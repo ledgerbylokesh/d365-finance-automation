@@ -1,0 +1,5 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoJournalImports","value":[
+ {"company":"FIC-A","reference":"J-001","account":"A600","offset":"L100","dimension":"LAB","date":"2026-10-25","currency":"USD","debit":"110.00","credit":"0"},
+ {"company":"FIC-A","reference":"J-002","account":"A600","offset":"L100","dimension":"LAB","date":"2026-10-25","currency":"USD","debit":"0","credit":"25"},
+ {"company":"FIC-B","reference":"J-001","account":"A600","offset":"L100","dimension":"LAB","date":"2026-10-25","currency":"USD","debit":"5.12","credit":"0"}
+]}

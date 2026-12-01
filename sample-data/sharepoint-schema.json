@@ -1,0 +1,49 @@
+{
+  "JournalStaging": {
+    "key": "JournalKey",
+    "select": [
+      "JournalKey",
+      "Company",
+      "Account",
+      "Status"
+    ],
+    "fields": {
+      "JournalKey": "string",
+      "Company": "string",
+      "Account": "string",
+      "Status": "string"
+    }
+  },
+  "InvoiceBatches": {
+    "key": "BatchKey",
+    "select": [
+      "BatchKey",
+      "Company",
+      "DifferenceDecimal",
+      "Balanced"
+    ],
+    "fields": {
+      "BatchKey": "string",
+      "Company": "string",
+      "DifferenceDecimal": "string",
+      "Balanced": "boolean"
+    }
+  },
+  "LedgerRequests": {
+    "key": "RequestKey",
+    "select": [
+      "RequestKey",
+      "Company",
+      "Period",
+      "Revision",
+      "Status"
+    ],
+    "fields": {
+      "RequestKey": "string",
+      "Company": "string",
+      "Period": "string",
+      "Revision": "number",
+      "Status": "string"
+    }
+  }
+}

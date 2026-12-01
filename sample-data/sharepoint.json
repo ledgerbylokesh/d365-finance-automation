@@ -1,0 +1,42 @@
+{
+  "JournalStaging": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "JournalKey": "FIC-A|J-001",
+          "Company": "FIC-A",
+          "Account": "A600",
+          "Status": "Ready"
+        }
+      }
+    ]
+  },
+  "InvoiceBatches": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "BatchKey": "FIC-A|B-1",
+          "Company": "FIC-A",
+          "DifferenceDecimal": "0.00",
+          "Balanced": true
+        }
+      }
+    ]
+  },
+  "LedgerRequests": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "RequestKey": "FIC-A|2026-10",
+          "Company": "FIC-A",
+          "Period": "2026-10",
+          "Revision": 4,
+          "Status": "Pending"
+        }
+      }
+    ]
+  }
+}

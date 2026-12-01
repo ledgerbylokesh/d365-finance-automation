@@ -1,0 +1,5 @@
+[
+ {"company":"FIC-A","period":"2026-10","status":"On hold","revision":4,"moduleAccess":{"General ledger":{"access":"None"}}},
+ {"company":"FIC-B","period":"2026-10","status":"On hold","revision":4,"moduleAccess":{}},
+ {"company":"FIC-C","period":"2026-10","status":"Permanently closed","revision":9,"moduleAccess":{}}
+]

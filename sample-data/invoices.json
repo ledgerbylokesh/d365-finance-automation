@@ -1,0 +1,4 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoInvoiceBatches","value":[
+ {"company":"FIC-A","batch":"B-1","currency":"USD","debit":"33","credit":"33","status":"Posted"},
+ {"company":"FIC-B","batch":"B-1","currency":"USD","debit":"8.20","credit":"8","status":"Not posted"}
+]}
